@@ -1,0 +1,13 @@
+metric,value
+steps,1789
+median_retained,0.7669
+share_local,0.44438233650083847
+share_rewrite,0.354387926215763
+median_hub_retained,0.9608
+median_other_retained,0.6923
+pooled_hub_kept,0.7047904191616766
+pooled_other_kept,0.5333573106348213
+depth_matched_other_kept,0.5744658305123082
+mean_depth_kept,9.770369955156951
+mean_depth_dropped,13.109753777280359
+hub_definition,"non-target, non-start value used by >= 3 DISTINCT values of the old program"
