@@ -1,0 +1,4 @@
+experiment_id,hypothesis,dataset_version,architecture,hyperparameters,validation_strategy,cv_balanced_accuracy,std,training_time_s,memory_mb,improvement_vs_control,reproducibility_status,status
+E001,"Reproduce v20 baseline (six-backbone + pool + svc4c)","official_train_v1","Six-backbone LoRA24 + 4-view SVC + svc4c","weights q14v5=3.0,n14b=2.5,q8v5=2.0,ll8v5=1.0,q25_14=1.0,deb=1.0; ATLAS=0.20; pool capped 4k/model","5-fold GroupKFold prompt_id",,,,,,"not run","planned"
+E002,"Honest OOF fitted blend weights (Variant C)","official_train_v1","Same as E001","L-BFGS on OOF log-probs",,,+0.0282 dense / +0.0342 natural,,,,author-reported,"planned"
+E003,"Cluster-size-aware centring (disable on n<=3)","official_train_v1","svc4c gating by cluster size",,,,,"",,,hypothesis,"planned"
